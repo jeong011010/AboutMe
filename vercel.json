@@ -1,4 +1,7 @@
 {
+  "redirects": [
+    { "source": "/((?!auth/tiktok|tiktok).*)", "destination": "https://kimjazz.app/", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/auth/tiktok/callback", "destination": "/auth/tiktok/callback.html" }
   ]
